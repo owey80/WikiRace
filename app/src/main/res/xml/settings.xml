@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/pref_category_name">
+        <EditTextPreference
+            android:key="@string/pref_start_point_key"
+            android:title="@string/pref_start_point_title"
+            app:useSimpleSummaryProvider="true" />
+
+        <EditTextPreference
+            android:key="@string/pref_end_point_key"
+            android:title="@string/pref_end_point_title"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            android:key="@string/pref_toggle_timer_key"
+            android:title="@string/pref_toggle_timer_title"
+            android:entries="@array/pref_toggle_timer_entries"
+            android:entryValues="@array/pref_toggle_timer_values"
+            android:defaultValue="@string/pref_toggle_timer_default_value"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

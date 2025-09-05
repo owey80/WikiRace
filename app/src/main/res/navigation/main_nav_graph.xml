@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_nav_graph"
+    app:startDestination="@id/home">
+
+    <fragment
+        android:id="@+id/home"
+        android:label=""
+        android:name="com.example.cs492_wikirace.ui.HomeFragment">
+        <action
+            android:id="@+id/action_to_game"
+            app:destination="@id/game" />
+        <action
+            android:id="@+id/action_to_settings"
+            app:destination="@id/settings" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/game"
+        android:label=""
+        android:name="com.example.cs492_wikirace.ui.GameFragment">
+
+        <action
+            android:id="@+id/game_to_results"
+            app:destination="@id/results" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/settings"
+        android:label="@string/label_settings"
+        android:name="com.example.cs492_wikirace.ui.SettingsFragment" />
+
+    <fragment
+        android:id="@+id/results"
+        android:label="@string/label_results_page"
+        android:name="com.example.cs492_wikirace.ui.ResultFragment" >
+
+        <action
+            android:id="@+id/results_to_home"
+            app:destination="@id/home" />
+
+    </fragment>
+
+
+</navigation>
